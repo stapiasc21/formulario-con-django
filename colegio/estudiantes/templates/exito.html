@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Exitoso</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .success-box {
+            text-align: center;
+            background: rgba(255, 0, 0, 0.1);
+            border: 2px solid #e50914;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px #e50914;
+            animation: pulse 1.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 10px #e50914; }
+            100% { box-shadow: 0 0 25px #9b00ff; }
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #e50914;
+            text-shadow: 0 0 10px #e50914;
+            margin-bottom: 20px;
+        }
+
+        .check {
+            font-size: 60px;
+            color: #00ff99;
+            animation: bounce 1s ease;
+        }
+
+        @keyframes bounce {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background: linear-gradient(90deg, #e50914, #9b00ff);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.3s;
+        }
+
+        a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #9b00ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="success-box">
+        <div class="check">✅</div>
+        <h1>¡Registro Exitoso!</h1>
+        <a href="/estudiante/">Registrar otro estudiante</a>
+    </div>
+</body>
+</html>
